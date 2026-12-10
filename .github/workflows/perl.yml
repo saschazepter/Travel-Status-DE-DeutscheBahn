@@ -37,5 +37,7 @@ jobs:
         run: perl Build.PL
       - name: build
         run: ./Build
+      - name: Run Author Tests
+        run: prove -l xt
       - name: Run Tests
         run: prove -l t
